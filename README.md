@@ -1,70 +1,105 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Smart Study Planner
 
-## Available Scripts
+## Project Description
+Smart Study Planner is a MERN Stack web application that helps students organize their study sessions, manage study schedules, and track daily progress.
 
-In the project directory, you can run:
+## Features
+- Student registration and login
+- Secure password encryption using bcrypt
+- JWT authentication
+- Add, view, edit and delete study sessions
+- Subject and topic management
+- Study date, duration and reminder time
+- Daily study progress tracking
+- Due Now and Overdue session tracking
+- Protected user-specific study data
+- React Router navigation
 
-### `npm start`
+## Technologies Used
+- MongoDB Atlas
+- Express.js
+- React.js
+- Node.js
+- Mongoose
+- JWT
+- bcrypt
+- CSS
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Project Structure
+```text
+smart-study-planner/
+│
+├── client/
+│   └── src/
+│
+└── server/
+    ├── models/
+    ├── routes/
+    ├── middleware/
+    └── server.js
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Installation and Setup
 
-### `npm test`
+### Backend
+```bash
+cd server
+npm install
+node server.js
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Frontend
+```bash
+cd client
+npm install
+npm start
+```
 
-### `npm run build`
+## Environment Variables
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Create a `.env` file inside the server folder.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+PORT=5001
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Never upload the `.env` file to GitHub.
 
-### `npm run eject`
+## API Endpoints
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Authentication
+- POST /api/auth/register
+- POST /api/auth/login
+- GET /api/auth/profile
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Study Sessions
+- POST /api/study-tasks
+- GET /api/study-tasks
+- GET /api/study-tasks/:id
+- PUT /api/study-tasks/:id
+- DELETE /api/study-tasks/:id
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+All study session APIs require JWT authentication.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## AI-Assisted Development
 
-## Learn More
+### Prompt 1: Backend Development
+"Help me create a Node.js and Express backend for a Smart Study Planner application using MongoDB and Mongoose. Include user registration, login, JWT authentication and study session CRUD APIs."
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Prompt 2: Frontend Development
+"Help me develop a React frontend for a Smart Study Planner with registration, login, dashboard, add study session, edit session and delete session components."
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Prompt 3: Debugging and Validation
+"Review my MERN Stack Smart Study Planner code, identify errors, improve form validation and ensure that each logged-in user can access only their own study sessions."
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### How AI Output Was Verified
+- Reviewed the generated code and understood its functionality.
+- Tested registration and login using Postman.
+- Tested study session CRUD operations.
+- Checked frontend functionality in the browser.
+- Verified protected routes and user-specific data access.
+## Testing
+The application was tested using the browser and Postman for authentication and study session operations.
